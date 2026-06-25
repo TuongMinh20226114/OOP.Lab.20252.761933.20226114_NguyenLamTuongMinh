@@ -1,0 +1,15 @@
+Câu 1: Tại sao cần sử dụng biến static trong class hust.soict.dsai.aims.media.DigitalVideoDisc?
+
+Biến static được dùng để đếm tổng số DVD đã được tạo. Mỗi khi tạo một DVD mới, biến này tăng lên và được dùng để gán id cho DVD đó. Nhờ vậy mỗi DVD sẽ có một id riêng, không bị trùng. Nếu không dùng static thì mỗi object sẽ có biến riêng và không thể đếm chung được.
+
+Câu 2: Tại sao sử dụng varargs trong phương thức addDigitalVideoDisc?
+
+Varargs cho phép truyền vào nhiều DVD cùng lúc thay vì chỉ một. Nhờ đó có thể thêm nhiều DVD chỉ bằng một lần gọi hàm, giúp code gọn hơn và linh hoạt hơn so với cách thêm từng DVD.
+
+Câu 3: So sánh tìm kiếm theo ID và theo title?
+
+Tìm theo ID thì chính xác vì mỗi DVD có một ID duy nhất nên sẽ trả về đúng một kết quả. Còn tìm theo title thì linh hoạt hơn vì có thể tìm gần đúng (dùng contains), nhưng có thể ra nhiều kết quả hoặc không chính xác hoàn toàn nếu tên giống nhau
+
+Câu 4: Tại sao swap trong TestPassingParameter không làm thay đổi kết quả?
+
+Vì Java truyền tham số theo kiểu pass-by-value. Khi truyền object vào hàm thì thực chất là truyền bản sao của reference. Việc hoán đổi chỉ xảy ra trên bản sao này, nên không ảnh hưởng đến object bên ngoài hàm.

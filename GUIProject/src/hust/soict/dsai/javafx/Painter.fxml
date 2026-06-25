@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.canvas.Canvas?>
+<?import javafx.scene.control.ColorPicker?>
+<?import javafx.scene.layout.BorderPane?>
+
+<BorderPane
+        xmlns:fx="http://javafx.com/fxml"
+        fx:controller="hust.soict.dsai.javafx.PainterController">
+
+    <top>
+        <ColorPicker
+                fx:id="colorPicker"/>
+    </top>
+
+    <center>
+        <Canvas
+                fx:id="canvas"
+                width="800"
+                height="500"
+                onMouseDragged="#mouseDragged"/>
+    </center>
+
+</BorderPane>

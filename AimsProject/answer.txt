@@ -1,0 +1,40 @@
+Tại sao sử dụng tính kế thừa (Inheritance)?
+- Tính kế thừa giúp các lớp con có thể sử dụng lại thuộc tính và phương thức
+của lớp cha, giúp giảm trùng lặp code và dễ bảo trì chương trình hơn.
+
+Sự khác nhau giữa abstract class và interface?
+- Abstract class có thể chứa thuộc tính, constructor và các phương thức đã cài đặt.
+- Interface chủ yếu dùng để định nghĩa hành vi mà các lớp phải triển khai.
+- Một lớp chỉ kế thừa được một abstract class nhưng có thể implement nhiều interface.
+
+Tại sao sử dụng ArrayList thay cho mảng?
+- ArrayList có kích thước động, không cần khai báo cố định.
+- Dễ thêm/xóa phần tử.
+- Có nhiều hàm hỗ trợ có sẵn như add(), remove(), contains().
+
+Đa hình (Polymorphism) là gì?
+- Đa hình cho phép các đối tượng thuộc nhiều lớp khác nhau
+được xử lý thông qua cùng kiểu lớp cha hoặc interface.
+
+Tại sao cần interface Playable?
+- Interface Playable định nghĩa phương thức play()
+cho các đối tượng có thể phát được như DVD, CD và Track.
+
+Comparator dùng để làm gì?
+- Comparator được sử dụng để sắp xếp đối tượng
+theo nhiều tiêu chí khác nhau như:
+- title → cost
+- cost → title
+
+Lab04 cải tiến gì so với Lab03?
+- Áp dụng kế thừa (Inheritance)
+- Sử dụng abstract class
+- Sử dụng interface
+- Dùng ArrayList thay cho array
+- Thêm CompactDisc và Track
+- Áp dụng polymorphism
+- Thêm Comparator để sắp xếp Media
+
+Ý nghĩa của phương thức equals()?
+- Phương thức equals() dùng để so sánh nội dung giữa hai đối tượng
+thay vì so sánh địa chỉ bộ nhớ.

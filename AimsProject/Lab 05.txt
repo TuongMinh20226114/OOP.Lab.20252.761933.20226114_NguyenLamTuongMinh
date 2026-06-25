@@ -1,0 +1,35 @@
+1. Sự khác nhau giữa AWT và Swing?
+- AWT sử dụng các thành phần giao diện phụ thuộc hệ điều hành.
+- Swing là thư viện GUI thuần Java, phong phú và linh hoạt hơn.
+
+2. Vai trò của Layout Manager?
+Layout Manager giúp sắp xếp các thành phần giao diện tự động.
+
+3. JavaFX có ưu điểm gì?
+- Hỗ trợ FXML.
+- Tách giao diện và xử lý.
+- Giao diện hiện đại hơn Swing.
+
+4. Tại sao cần ObservableList?
+ObservableList cho phép TableView tự động cập nhật khi dữ liệu thay đổi.
+
+5. Mục đích của Exception Handling?
+Giúp chương trình xử lý lỗi an toàn và tránh bị dừng đột ngột.
+
+6. Tại sao tạo PlayerException?
+Để xử lý các lỗi khi phát DVD, CD hoặc Track có độ dài không hợp lệ.
+
+7. Lab05 cải tiến gì so với Lab04?
+- Thêm GUI bằng Swing và JavaFX.
+- Thêm FXML và Controller.
+- Thêm Exception Handling.
+- Chuyển AIMS từ CLI sang GUI.
+
+8. Khi nào phát sinh PlayerException?
+Khi DVD, CD hoặc Track có độ dài nhỏ hơn hoặc bằng 0.
+
+9. ObservableList khác ArrayList như thế nào?
+ObservableList có thể thông báo cho giao diện khi dữ liệu thay đổi.
+
+10. Vai trò của Controller trong JavaFX?
+Controller xử lý sự kiện và liên kết giữa giao diện với dữ liệu.
